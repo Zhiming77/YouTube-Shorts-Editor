@@ -1,0 +1,8 @@
+PySide6>=6.5.0
+moviepy>=1.0.3
+opencv-python>=4.5.0
+Pillow>=9.0.0
+pyttsx3>=2.90
+pydub>=0.25.1
+yt-dlp>=2024.4.9
+git+https://github.com/awslabs/amazon-polly-closed-caption-subtitle-generator.git
