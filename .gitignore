@@ -15,3 +15,9 @@ dist/
 *.dll
 *.lib
 *.exe
+
+# Virtual environments
+ytshortcreator/
+.venv/
+venv/
+env/
