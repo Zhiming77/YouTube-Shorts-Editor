@@ -13,3 +13,5 @@ dist/
 *.srt
 *.vtt
 *.dll
+*.lib
+*.exe
